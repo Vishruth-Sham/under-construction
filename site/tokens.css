@@ -1,0 +1,80 @@
+:root {
+  color-scheme: light;
+
+  --stone-0: #f1f1eb;
+  --stone-1: #e7e6dc;
+  --ink: #17181c;
+  --ink-soft: #54544e;
+  --paper: #ffffff;
+  --purple: #5b2a86;
+  --purple-tint: #eee6f5;
+  --green: #1c7a3d;
+  --green-tint: #e4f1e7;
+  --amber: #c77e1d;
+  --amber-tint: #fbeedb;
+  --red: #b23a2e;
+  --red-tint: #f8e7e5;
+  --line: #d8d6cb;
+  --line-strong: #b9b7a9;
+
+  --color-paper: var(--stone-0);
+  --color-paper-raised: var(--paper);
+  --color-paper-hover: var(--purple-tint);
+  --color-paper-warm: var(--stone-1);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-muted: var(--ink-soft);
+  --color-rule: var(--line);
+  --color-rule-strong: var(--line-strong);
+  --color-accent: var(--purple);
+  --color-accent-dark: #432060;
+  --color-accent-ink: var(--paper);
+  --color-focus: var(--purple);
+  --color-info: var(--purple);
+  --color-warning: var(--amber);
+  --color-danger: var(--red);
+  --color-success: var(--green);
+  --color-shadow: transparent;
+  --color-overlay: rgb(23 24 28 / 28%);
+
+  --font-display: "Zilla Slab", Georgia, serif;
+  --font-body: "Inter", Arial, sans-serif;
+  --font-data: "Space Grotesk", "Arial Narrow", sans-serif;
+
+  --text-xs: 0.72rem;
+  --text-sm: 0.84rem;
+  --text-base: 1rem;
+  --text-md: 1.15rem;
+  --text-lg: 1.4rem;
+  --text-xl: clamp(1.65rem, 1.35rem + 1.2vw, 2.35rem);
+
+  --space-3xs: 0.125rem;
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-pill: 999px;
+
+  --shadow-whisper: 0 1px 2px var(--color-shadow);
+  --shadow-panel: 0 10px 40px var(--color-shadow);
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 400;
+  --z-toast: 500;
+
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}

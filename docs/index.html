@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A field guide to the Under Construction Bengaluru infrastructure tracker."
+    />
+    <title>Under Construction — field guide</title>
+    <link rel="icon" href="../site/public/favicon.svg" />
+    <link rel="stylesheet" href="./styles.css?v=2" />
+  </head>
+  <body>
+    <a class="skip-link" href="#guide">Skip to the guide</a>
+
+    <header class="masthead">
+      <p class="issue-line">Field guide · Bengaluru · 2026</p>
+      <p class="wordmark"><span>Under</span> <span>Construction</span></p>
+      <p class="tagline">Bengaluru infrastructure tracker</p>
+      <nav aria-label="Documentation">
+        <a aria-current="page" href="./index.html">Field guide</a>
+        <a href="./architecture.md">Architecture</a>
+        <a href="./data-contract.md">Data contract</a>
+        <a href="./contributing.md">Contributing</a>
+      </nav>
+      <span class="double-rule" aria-hidden="true"></span>
+    </header>
+
+    <main id="guide" class="document">
+      <aside class="contents" aria-label="On this page">
+        <strong>On this page</strong>
+        <a href="#premise">The premise</a>
+        <a href="#shape">System shape</a>
+        <a href="#evidence">Evidence rules</a>
+        <a href="#privacy">Public boundary</a>
+        <a href="#work">Working locally</a>
+      </aside>
+
+      <article class="prose">
+        <p class="lede">
+          Public projects change in pieces. A sanctioned cost moves before a
+          deadline does. A package finishes while the corridor remains open.
+          A bill is paid without saying how much concrete is in the ground.
+          This tracker keeps those facts apart.
+        </p>
+
+        <section id="premise">
+          <h1>The premise.</h1>
+          <p>
+            Under Construction is not a scorecard and it does not predict
+            whether a project is healthy. It is a dated ledger: who published a
+            number, which project or contract it belongs to, when it applied,
+            and exactly where a reviewer can find it again.
+          </p>
+          <p>
+            The resident interface is deliberately simpler than the machinery
+            underneath. A person can search, filter, inspect the map and open a
+            project dossier. The code retains the uncertainty that the
+            interface must not hide.
+          </p>
+        </section>
+
+        <section id="shape">
+          <h2>System shape.</h2>
+          <ol class="sequence">
+            <li>
+              <strong>Collect.</strong>
+              Read structured government portals and preserve response hashes.
+            </li>
+            <li>
+              <strong>Identify.</strong>
+              Match agency, project, tender and work-order identifiers before
+              considering title similarity.
+            </li>
+            <li>
+              <strong>Review.</strong>
+              Hold ambiguous identities and material conflicts outside the
+              published ledger.
+            </li>
+            <li>
+              <strong>Resolve.</strong>
+              Reconstruct the strongest approved value as of any date without
+              deleting its predecessors.
+            </li>
+            <li>
+              <strong>Publish.</strong>
+              Export the ledger and map geometry as a curated snapshot.
+            </li>
+          </ol>
+        </section>
+
+        <blockquote>
+          A payment can prove that money moved. It cannot prove that a road is
+          64 percent complete.
+        </blockquote>
+
+        <section id="evidence">
+          <h2>Evidence rules.</h2>
+          <p>
+            Budgets, estimates, awards, expenditure and individual payments are
+            different fields. So are original deadlines, revisions and actual
+            completion. Physical progress is accepted only when the source
+            reports it explicitly.
+          </p>
+          <dl class="terms">
+            <div>
+              <dt>Project</dt>
+              <dd>The public outcome residents recognise.</dd>
+            </div>
+            <div>
+              <dt>Package</dt>
+              <dd>A contract-sized part of that outcome.</dd>
+            </div>
+            <div>
+              <dt>Observation</dt>
+              <dd>One sourced field value, effective on a stated date.</dd>
+            </div>
+            <div>
+              <dt>Snapshot</dt>
+              <dd>An immutable approved publication state.</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section id="privacy">
+          <h2>Public boundary.</h2>
+          <p>
+            The open repository contains code and documentation, not the
+            production ledger. Raw portal responses, review queues, analyst
+            notes, generated map exports, hosting identifiers and environment
+            values stay outside Git history.
+          </p>
+          <p class="note">
+            The boundary is technical as well as editorial: ignore rules block
+            the known data paths, and the public repository begins with fresh
+            history rather than inheriting the private deployment history.
+          </p>
+        </section>
+
+        <section id="work">
+          <h2>Working locally.</h2>
+          <p>
+            Start with the core tests. Run collectors one source at a time.
+            Inspect the review report before importing. Generate the website’s
+            four data files locally, then run the interface from the
+            <code>site/</code> directory.
+          </p>
+          <pre><code>npm test
+npm run collect:bbmp
+npm run import:live-projects
+cd site &amp;&amp; npm install &amp;&amp; npm run dev</code></pre>
+          <p>
+            Continue with the
+            <a href="./contributing.md">contribution guide</a>, or inspect the
+            <a href="./data-contract.md">public data contract</a> before
+            changing an exporter.
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer class="colophon">
+      <strong>Under Construction</strong>
+      <span>Independent civic software.</span>
+      <span>Production data intentionally excluded.</span>
+    </footer>
+  </body>
+</html>

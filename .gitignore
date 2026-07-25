@@ -1,0 +1,38 @@
+# Production and collected civic data
+/data/
+/outputs/
+/work/
+/site/public/data/*
+!/site/public/data/README.md
+
+# Private hosting metadata and secrets
+/site/.openai/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Raw portal responses and analyst exports
+**/raw/
+**/collected/
+**/review/
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.zip
+*.kmz
+
+# Generated output
+node_modules/
+dist/
+.next/
+.vinext/
+.wrangler/
+coverage/
+*.tsbuildinfo
+__pycache__/
+*.pyc
+.DS_Store
+
