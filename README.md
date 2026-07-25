@@ -6,6 +6,8 @@ Under Construction is an evidence-led ledger and map interface for Bengaluru’s
 public works. It keeps budgets, deadlines, reported physical progress and map
 placement separate—then preserves the dated source behind every value.
 
+[Open the live Bengaluru tracker](https://under-construction-nine-omega.vercel.app)
+
 > **Data boundary**
 >
 > This repository contains the tracking engine, collectors, website source and
@@ -124,7 +126,6 @@ data; the repository ignore rules block the directory by default.
 
 ## Publication boundary
 
-This repository is prepared for review only. It has no configured public remote,
-no production dataset and no licence grant yet. A maintainer should choose the
-licence and inspect the staged file list before any public push.
-
+This is the public source repository. It contains no production dataset and no
+licence grant yet. The public Vercel deployment receives a reviewed data export
+separately; generated ledger and geometry files remain outside Git history.
