@@ -11,8 +11,6 @@
   </p>
   <p>
     <a href="https://under-construction-nine-omega.vercel.app"><strong>Open the live tracker →</strong></a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="docs/index.html">Read the field guide</a>
   </p>
 </div>
 
