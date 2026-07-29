@@ -22,12 +22,6 @@ Under Construction is an independent, unofficial view of Bengaluru’s public
 works. It turns scattered government records into one map and one
 plain-language project view for residents.
 
-> **Public code. Private production data.**
->
-> This repository contains the tracking engine, collectors, interface and data
-> contracts. Production ledgers, portal responses, review queues, generated
-> GeoJSON and hosting identifiers stay outside Git history.
-
 ## The model
 
 | Dimension | What remains separate |
